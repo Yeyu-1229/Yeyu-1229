@@ -25,31 +25,33 @@
 </p>
 
 <p align="center">
-  <strong>Toolbox</strong> · exploring &amp; learning<br>
+  <strong>🧰 Toolbox</strong> · exploring &amp; learning<br>
   <img src="assets/toolbox.png" width="420" alt="Nine icons for Python, OpenCV, YOLO, ComfyUI, Git, Blender, Unity, Unreal and C#"><br>
   <code>Python</code> <code>OpenCV</code> <code>YOLO</code> <code>ComfyUI</code> <code>Git</code>
   <code>Blender</code> <code>Unity</code> <code>Unreal</code> <code>C#</code>
 </p>
 
-## My Lab
+## 🧪 My Lab
 
-| Computer Vision | Generative Media | Digital Worlds |
+| 🔍 Computer Vision | 🎬 Generative Media | 🎮 Digital Worlds |
 | --- | --- | --- |
 | Learning to spot barcodes on shipping labels and read the digits, leading zeros and all. | Making AI-assisted short films. I like testing how much tension one quiet shot can hold. | Building exhibits for *Time Museum* in Unity and trying out small game ideas. |
 
-## Current Quests
+## ⚡ Current Quests
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/quest-pulse-still.png"><img src="assets/quest-pulse.webp" width="18" alt=""></picture> **In progress**
 
 - **Python & vision:** Test the barcode reader on a label it hasn't seen before.
 - **Creative AI:** Keep a character and the lighting consistent across two shots.
 - **Interactive Unity:** Make an exhibit respond when a visitor walks up and presses a key.
 
-## GitHub Activity
+## 📊 GitHub Activity
 
 My contribution calendar lives further down my [GitHub profile](https://github.com/Yeyu-1229?tab=overview).
 
-## Cool Finds
+## 💎 Cool Finds
 
-A few gems from the open-source community.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/finds-gem-still.png"><img src="assets/finds-gem.webp" width="22" alt=""></picture> A few gems from the open-source community.
 
 | Project | Creator | Try it for… |
 | --- | --- | --- |
@@ -57,8 +59,16 @@ A few gems from the open-source community.
 | [Animation Movie Test Skills](https://github.com/SakitamAnler/Animation-Movie-Test-Skills) | SakitamAnler | The holographic cards that inspired this page. |
 | [Sandspiel](https://github.com/MaxBittker/sandspiel) | MaxBittker | Drawing with sand, then seeing what water does to it. |
 
-## Say Hello
+## 📮 Say Hello
 
-[xzy051229@163.com](mailto:xzy051229@163.com) · [@Yeyu-1229](https://github.com/Yeyu-1229)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hello-envelope-still.png"><img src="assets/hello-envelope.webp" width="22" alt=""></picture> [xzy051229@163.com](mailto:xzy051229@163.com) · [@Yeyu-1229](https://github.com/Yeyu-1229)
 
-*Still raining. Still exploring.*
+<p align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/footer-dark-still.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/footer-light-still.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.webp">
+  <img src="assets/footer-light.webp" width="360" alt="Still raining. Still exploring.">
+</picture>
+</p>
