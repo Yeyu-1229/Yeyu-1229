@@ -1,16 +1,49 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Yeyu.</h1>
+<p align="center">Curiosity online · <code>curiosity.exe</code></p>
 
-<!--
-**Yeyu-1229/Yeyu-1229** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-day.webp">
+  <img src="assets/hero-day.webp" alt="Yeyu’s green-haired avatar beside a rain-soaked canal in Jiangnan." width="100%">
+</picture>
 
-Here are some ideas to get you started:
+<p align="center">Making interesting things between AI, 3D and games.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <strong>Toolbox</strong> · exploring &amp; learning<br>
+  <img src="assets/toolbox.png" width="420" alt="Nine icons for Python, OpenCV, YOLO, ComfyUI, Git, Blender, Unity, Unreal and C#"><br>
+  <code>Python</code> <code>OpenCV</code> <code>YOLO</code> <code>ComfyUI</code> <code>Git</code>
+  <code>Blender</code> <code>Unity</code> <code>Unreal</code> <code>C#</code>
+</p>
+
+## My Lab
+
+| Computer Vision | Generative Media | Digital Worlds |
+| --- | --- | --- |
+| Learning to spot barcodes on shipping labels and read the digits, leading zeros and all. | Making AI-assisted short films. I like testing how much tension one quiet shot can hold. | Building exhibits for *Time Museum* in Unity and trying out small game ideas. |
+
+## Current Quests
+
+- **Python & vision:** Test the barcode reader on a label it hasn't seen before.
+- **Creative AI:** Keep a character and the lighting consistent across two shots.
+- **Interactive Unity:** Make an exhibit respond when a visitor walks up and presses a key.
+
+## GitHub Activity
+
+My contribution calendar lives further down my [GitHub profile](https://github.com/Yeyu-1229?tab=overview).
+
+## Cool Finds
+
+Three projects by other creators that I'd happily lose an afternoon to:
+
+| Project | Creator | Try it for… |
+| --- | --- | --- |
+| [A Dark Room](https://github.com/doublespeakgames/adarkroom) | doublespeakgames | A fire to light. The rest is better unspoiled. |
+| [Animation Movie Test Skills](https://github.com/SakitamAnler/Animation-Movie-Test-Skills) | SakitamAnler | The holographic cards that inspired this page. |
+| [Sandspiel](https://github.com/MaxBittker/sandspiel) | MaxBittker | Drawing with sand, then seeing what water does to it. |
+
+## Say Hello
+
+[xzy051229@163.com](mailto:xzy051229@163.com) · [@Yeyu-1229](https://github.com/Yeyu-1229)
+
+*Still raining. Still exploring.*
