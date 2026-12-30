@@ -1,5 +1,12 @@
-<h1 align="center">Hi, I'm Yeyu.</h1>
-<p align="center">Curiosity online · <code>curiosity.exe</code></p>
+<p align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/greeting-dark-still.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/greeting-light-still.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/greeting-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/greeting-light.webp">
+  <img src="assets/greeting-light.webp" width="720" alt="Hi, I'm Yeyu. Curiosity online · curiosity.exe">
+</picture>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.webp">
@@ -7,7 +14,15 @@
   <img src="assets/hero-day.webp" alt="Yeyu’s green-haired avatar beside a rain-soaked canal in Jiangnan." width="100%">
 </picture>
 
-<p align="center">Making interesting things between AI, 3D and games.</p>
+<p align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/intro-dark-still.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-light-still.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.webp">
+  <img src="assets/intro-light.webp" width="720" alt="Making interesting things between AI, 3D and games.">
+</picture>
+</p>
 
 <p align="center">
   <strong>Toolbox</strong> · exploring &amp; learning<br>
