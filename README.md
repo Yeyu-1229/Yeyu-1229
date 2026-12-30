@@ -34,7 +34,7 @@ My contribution calendar lives further down my [GitHub profile](https://github.c
 
 ## Cool Finds
 
-Three projects by other creators that I'd happily lose an afternoon to:
+A few gems from the open-source community.
 
 | Project | Creator | Try it for… |
 | --- | --- | --- |
